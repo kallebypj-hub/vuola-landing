@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vuolá — seu segundo cérebro no WhatsApp</title>
+<meta name="description" content="Joga a bagunça no WhatsApp, o Vuolá organiza e te lembra na hora certa. Áudio, print ou texto — fricção zero." />
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --line:#262b36;
+    --fg:#f3f5f9; --muted:#9aa3b2; --brand:#25d366; --brand2:#1ebe5d;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%, #1b2430 0%, var(--bg) 55%);
+    color:var(--fg); line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:28px 20px 64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+  .dot{width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 16px var(--brand)}
+  h1{font-size:clamp(28px,7vw,44px);line-height:1.1;letter-spacing:-.03em;margin:40px 0 14px;font-weight:850}
+  h1 em{color:var(--brand);font-style:normal}
+  .sub{font-size:clamp(16px,4.2vw,20px);color:var(--muted);max-width:540px}
+  .demo{
+    margin:34px 0 8px;border:1px solid var(--line);border-radius:var(--radius);
+    background:var(--card);aspect-ratio:9/12;max-height:520px;
+    display:flex;align-items:center;justify-content:center;color:var(--muted);
+    background-image:linear-gradient(160deg,#1a1f29,#12151b);overflow:hidden;text-align:center;
+  }
+  .demo span{font-size:14px;opacity:.8;padding:24px}
+  /* Substitua a .demo por: <video src="demo.mp4" autoplay muted loop playsinline></video> */
+  .bullets{display:grid;gap:14px;margin:30px 0 8px}
+  .b{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px}
+  .b .ico{font-size:22px;line-height:1}
+  .b h3{font-size:16px;margin-bottom:2px}
+  .b p{font-size:14px;color:var(--muted)}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--brand);color:#06210f;font-weight:800;font-size:18px;
+    text-decoration:none;border-radius:999px;padding:18px 22px;margin-top:30px;
+    box-shadow:0 10px 30px -8px rgba(37,211,102,.55);transition:transform .08s ease,background .2s;
+  }
+  .cta:active{transform:translateY(1px)}
+  .cta:hover{background:var(--brand2)}
+  .fine{color:var(--muted);font-size:13px;text-align:center;margin-top:14px}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:48px;opacity:.7}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> Vuolá</div>
+
+    <h1>"Eu tinha alguma coisa pra fazer hoje… <em>meu Deus, o que era?</em>"</h1>
+    <p class="sub">O Vuolá é sua memória externa no WhatsApp. Você joga a bagunça — áudio, print, recado — e ele organiza, te lembra na hora certa e te devolve quando você pede.</p>
+
+    <div class="demo">
+      <span>▶ Vídeo demo (15s)<br/><small>troque este bloco por &lt;video&gt; com o seu Reels</small></span>
+    </div>
+
+    <div class="bullets">
+      <div class="b"><div class="ico">🎙️</div><div><h3>Manda do seu jeito</h3><p>Áudio do amigo marcando rolê, print de boleto ou só "terça 15h dentista".</p></div></div>
+      <div class="b"><div class="ico">🧠</div><div><h3>Ele entende e organiza</h3><p>Transcreve o áudio, lê a imagem e guarda o que importa — sem você digitar data em campo nenhum.</p></div></div>
+      <div class="b"><div class="ico">⏰</div><div><h3>Te lembra na hora certa</h3><p>De manhã, a lista do dia. Antes do compromisso, o alerta. Você só vive a vida.</p></div></div>
+    </div>
+
+    <a class="cta" id="cta" href="#">💬 Começar grátis no WhatsApp</a>
+    <p class="fine">7 dias grátis. Sem cartão. Sem cadastro. É só mandar "oi".</p>
+
+    <footer>Vuolá · seu segundo cérebro no WhatsApp</footer>
+  </div>
+
+  <script>
+    // Número do bot (DDI+DDD+número, só dígitos). Testar o link depois de publicar.
+    const NUMERO = "5588992963770";
+    document.getElementById('cta').href = `https://wa.me/${NUMERO}?text=oi`;
+  </script>
+</body>
+</html>
