@@ -1,0 +1,9 @@
+Coloque aqui as mídias da página Garimpo:
+
+- demo.mp4         -> vídeo do herói (água escorrendo + pé firme), 10-15s, mudo, < 2 MB
+- demo-poster.jpg  -> frame do vídeo enquanto carrega
+- antes.jpg        -> piso liso molhado (antes)
+- depois.jpg       -> pé firme no tapete (depois)
+- og.jpg           -> imagem de compartilhamento/anúncio, 1200x630
+
+Sem esses arquivos a página funciona normalmente, exibindo placeholders.
